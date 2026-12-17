@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "passguard"
+version = "0.1.0"
+description = "Check whether a password appears in known data breaches, without sending the password anywhere."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [{ name = "Mohammad Rahmat Ullah" }]
+keywords = ["security", "password", "haveibeenpwned", "k-anonymity", "cli"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Environment :: Console",
+  "Topic :: Security",
+]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+passguard = "passguard.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/rahmatullahdu/passguard"
+
+[tool.setuptools]
+packages = ["passguard"]
